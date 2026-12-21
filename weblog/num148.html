@@ -16,6 +16,83 @@
   <link rel="stylesheet" type="text/css" href="../styles/sp.css" media="screen and (max-width:768px)">
   <link rel="stylesheet" type="text/css" href="../styles/music.css" media="screen">
   <link rel="icon" type="image/svg+xml" href="../media/svg-icon/favicon.svg">
+  <style>
+    :root {
+      --main: hsla(135, 15%, 35%);
+      --dark: hsla(135, 15%, 25%);
+      --light: hsla(135, 35%, 75%, 0.5);
+    }
+
+    #quiz {
+      max-width: 480px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1rem;
+    }
+
+    #quiz fieldset {
+      margin: 0 1em;
+      padding: 1rem 1.25rem;
+      background: var(--light);
+      border: 2px solid var(--main);
+      border-radius: 12px;
+    }
+
+    #quiz legend {
+      padding: 0 0.5rem;
+      font-weight: bold;
+      color: var(--dark);
+    }
+
+    #quiz label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-right: 1.5rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    #quiz label:hover {
+      background: var(--light);
+    }
+
+    #quiz input[type="radio"] {
+      accent-color: var(--main);
+      width: 1.1rem;
+      height: 1.1rem;
+    }
+
+    #quiz label:has(input:checked) {
+      background: var(--main);
+      color: #fff;
+    }
+
+    #quiz button[type="submit"] {
+      margin: 1em;
+      padding: 0.75rem;
+      border: none;
+      border-radius: 999px;
+      background: var(--main);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    #quiz button[type="submit"]:hover {
+      background: var(--dark);
+    }
+
+    #quiz button[type="submit"]:focus-visible,
+    #quiz input:focus-visible {
+      outline: 3px solid var(--dark);
+      outline-offset: 2px;
+    }
+  </style>
 </head>
 
 <body>
@@ -61,19 +138,19 @@
 
     <article class="weblog-text" id="num148">
       <p class="article-data">[with audio] #148</p>
-      <h1>【音声配信】*タイトル未定【第36回】</h1>
-      <p class="weblog-info">テーマ: <span class="bold-font solid-under-line">?????，etc...</span><span class="sp-none">&#65372;</span><br class="sp-text">
+      <h1>【音声配信】歳末のカタストロフィ &#127876;&#129669;&#127856;&#127822;&#127820;&#127825;&#127819;&#127827;【第36回】</h1>
+      <p class="weblog-info">テーマ: <span class="bold-font solid-under-line">テーマソング爆演，?????，etc...</span><span class="sp-none">&#65372;</span><br class="sp-text">
       時間: 約 <span class="bold-font solid-under-line">-</span> 分<span class="sp-none">&#65372;</span><br class="sp-text">
       料金: <span class="bold-font solid-under-line">無償</span>（サイト共通）</p>
-      <!-- <p class="il_img_sp"><img src="../media/others/weblog/radio/radio_35_2026-10-15_main.webp" class="inline_bigimg">
-      <p class="weblog-info"><span class="bold-font" style="font-size: 150%;">【&#128373;&#65039;マル秘ミッション&#11088;&#65039;】&#128070;画像を&#128269;拡大表示して，<span class="dotted-under-line"><span style="font-size: 150%;">3</span> の怨霊</span>を発見せよ！&#128123;&#128123;&#128123;</span><br>
-      ※上記画像はホモ・サピエンスの一個体が思考し，生成AI（OpenAI社・ChatGPT）に指示して出力させました（怨霊は人為）．</p>-->
+      <p class="il_img_sp"><img src="../media/others/weblog/radio/36_main.webp" class="inline_bigimg">
+      <p class="weblog-info">
+      ※上記画像はホモ・サピエンスの一個体が思考し，生成AI（OpenAI社・ChatGPT）に指示を入力して出力させました．</p>
       
       <p>[※準備中]</p>
 
       <h2 class="weblog-note">メニュー</h2>
       <div class="centering-wrap">
-        <p class="bold-font"><a href="#pickup">ピックアップ（お試しプレイ）</a>&#65372;<a href="#extra_img">擬似A/Bテスト&#128270;</a><!-- <a href="#files">ファイル</a>（←再生はこちら）&#65372;<a href="#extra_sound">切実な聴覚&#127925;</a>&#65372;<a href="#extra_img">幻想写真サーチ&#128270;</a>--></p>
+        <p class="bold-font"><a href="#files">ファイル&#9654;&#65039;</a>（←再生はこちら）&#65372;<a href="#pickup">ピックアップ（お試しプレイ）&#128251;</a>&#65372;<a href="#extra_img">擬似A/Bテスト&#128270;</a><!-- <a href="#extra_sound">切実な聴覚&#127925;</a>&#65372;<a href="#extra_img">幻想写真サーチ&#128270;</a>--></p>
         <!-- <details class="weblog-det-inn">
           <summary><span class="solid-under-line">（第 回）</span></summary>
           <ul>
@@ -82,15 +159,15 @@
         </details> -->
       </div>
 
-      <h2 class="weblog-note" id="pickup">ピックアップ（お試しプレイ）</h2>
+      <h2 class="weblog-note" id="pickup">ピックアップ（お試しプレイ）&#128251;</h2>
           <p style="text-indent:0;"><span class="bold-font solid-under-line">プレビューにもオススメ！本編の特徴的部分の抜粋音声です．</span></p>
           
-          <p class="note-title" id="pickup_a">&#127925; &#128251; テーマソングを弾き語りしちゃうね &#128521; &#127929;<span style="font-weight: normal;font-size:75%">［長さ: 約2分］</span></p>
+          <p class="note-title" id="pickup_a">Part.a &#127925; &#128251; テーマソングを弾き語りしちゃうね &#128521; &#127929;<span style="font-weight: normal;font-size:75%">［長さ: 約2分］</span></p>
           <p class="radio-audio"><audio id="player" preload="metadata" src="https://res.cloudinary.com/drtugcnem/video/upload/v1797352075/36_ex1_2026-12-15_320kbps_avnwmp.mp3" controls>
             お使いのブラウザはこのプレイヤーでの再生に対応していないようです．
           </audio></p>
       
-      <h2 class="weblog-note" id="extra_img">擬似A/Bテスト</h2>
+      <h2 class="weblog-note" id="extra_img">擬似A/Bテスト &#128270;</h2>
 
         <p style="text-indent:0;"><span class="bold-font" style="font-size: 1.25em;">【問】次の1〜4の各画像について，aとbのどちらが好みか選んでください．</span></p>
         <p>※なお，見出しは「擬似A/Bテスト」となっていますが，これはジョーク表現であり，データ収集は行なっておりませんのでご安心ください．</p>
@@ -104,57 +181,66 @@
         <p class="note-title" id="extra_d">4. プカプカフルネス &#128166; &#128735;</p>
           <p class="il_img_sp"><img src="../media/others/weblog/radio/36_compare_4.webp" class="inline_bigimg"></p>
           
-          <p style="text-indent: 0;"><span class="bold-font" style="font-size: 1.25em;">→あなたの好みをお聞かせくださいね！&#128140;</span></p>
+        <p style="text-indent: 0;"><span class="bold-font" style="font-size: 1.25em;">→あなたの好みをお聞かせくださいね！&#128140;</span></p>
+        
+        <form id="quiz" action="#" method="post" novalidate>
+          <fieldset>
+            <legend>問1</legend>
+            <label><input type="radio" name="q1" value="a"> a</label>
+            <label><input type="radio" name="q1" value="b"> b</label>
+          </fieldset>
+          <fieldset>
+            <legend>問2</legend>
+            <label><input type="radio" name="q2" value="a"> a</label>
+            <label><input type="radio" name="q2" value="b"> b</label>
+          </fieldset>
+          <fieldset>
+            <legend>問3</legend>
+            <label><input type="radio" name="q3" value="a"> a</label>
+            <label><input type="radio" name="q3" value="b"> b</label>
+          </fieldset>
+          <fieldset>
+            <legend>問4</legend>
+            <label><input type="radio" name="q4" value="a"> a</label>
+            <label><input type="radio" name="q4" value="b"> b</label>
+          </fieldset>
+          <button type="submit">送信</button>
+        </form>
+
+        <audio id="soundA" src="../media/others/weblog/radio/a.mp3" preload="auto"></audio>
+        <audio id="soundB" src="../media/others/weblog/radio/b.mp3" preload="auto"></audio>
+
+        <p>なお，<span class="solid-under-line bold-font">全項目回答なさった方には激レア級「歯槽膿漏サウンド」を，回答漏れのある方には中レア級「ワキガサウンド」をお届けしています</span>！ぜひ<span class="bold-font">「送信」</span>ボタンを押してね！（回答内容はサーバに送信されませんのでご安心ください．）</p>
+
         <h2>credit: 制作者とAI関与の具体</h2>
           <p>総合プロデューサーは淨樂 (2026)．常軌を逸した構図や技法の数々は，ホモ・サピエンスの能力と直観による．AIには歴代の生成画像たちとこだわり抜いた秘伝のプロンプトを入力し，素材として利用するための画像4枚を出力させ，ちょちょぎらせた．</p>
 
 
-<!--
-      <h2 class="weblog-note" id="files">ファイル</h2>
 
-        <p class="note-title" id="note_a">A パート: &#127881; オープニング♪ ——ちょっと待って，今の誰の声？ &#129315;<span style="font-weight: normal;font-size:75%">［長さ: 約18分］</span></p>
-        <p class="il_img_sp"><a href="https://drive.google.com/file/d/1cG1MuYmLa1k5Z_bATLDwkMUczlsRBR6o/preview" target="_blank" title="Google LLC さま. 別ドメインのサーバ上に公開されたファイルへジャンプします．"><img src="../media/others/weblog/radio/radio_35_2026-10-15_part-a.webp" class="inline_bigimg"></a></p>
-        <p style="text-indent:0;">&#9654; Part.a (1/3): <a href="https://drive.google.com/file/d/1cG1MuYmLa1k5Z_bATLDwkMUczlsRBR6o/preview" target="_blank" title="Google LLC さま. 別ドメインのサーバ上に公開されたファイルへジャンプします．" class="open-in-new-tab bold-font">"【音声配信】&#129302; AIから発狂メール届く！？急にイケボを出せば何とかなると思っている俺 &#128526;【第35回】" Part.a Talk Audio</a>（Date of website launch: Oct 16, 2026.）</p>
+      <h2 class="weblog-note" id="files">ファイル&#9654;&#65039;</h2>
 
-        <p class="note-title" id="note_a">B パート: &#129302; AIからのメールをガチ読み上げ &#128140;（本題）<span style="font-weight: normal;font-size:75%">［長さ: 約17分］</span></p>
+        <p class="note-title" id="note_a">A: テーマソング爆演カタストロフィ！&#128171;&#9996;&#65039;<span style="font-weight: normal;font-size:75%">［長さ: 約35分］</span></p>
+        <p class="il_img_sp"><a href="https://drive.google.com/file/d/190k2jBgshnajESU_bbezkCvzItDqEokm/preview" target="_blank" title="Google LLC さま. 別ドメインのサーバ上に公開されたファイルへジャンプします．"><img src="../media/others/weblog/radio/36_part-a.webp" class="inline_bigimg"></a></p>
+        <p style="text-indent:0;">&#9654; Part.a (1/3): <a href="https://drive.google.com/file/d/190k2jBgshnajESU_bbezkCvzItDqEokm/preview" target="_blank" title="Google LLC さま. 別ドメインのサーバ上に公開されたファイルへジャンプします．" class="open-in-new-tab bold-font">"【音声配信】歳末のカタストロフィ【第36回】" Part.a Talk Audio</a>（Date of website launch: Dec 21, 2026.）</p>
+<!---
+        <p class="note-title" id="note_a">B パート: -<span style="font-weight: normal;font-size:75%">［長さ: 約-分］</span></p>
         <p class="il_img_sp"><a href="https://drive.google.com/file/d/1ZAyCZ4gJ53Gm8gwvCbR5rDC0RVnfFILo/preview" target="_blank" title="Google LLC さま. 別ドメインのサーバ上に公開されたファイルへジャンプします．"><img src="../media/others/weblog/radio/radio_35_2026-10-15_part-b.webp" class="inline_bigimg"></a></p>
         <p style="text-indent:0;">&#9654; Part.b (2/3): <a href="https://drive.google.com/file/d/1ZAyCZ4gJ53Gm8gwvCbR5rDC0RVnfFILo/preview" target="_blank" title="Google LLC さま. 別ドメインのサーバ上に公開されたファイルへジャンプします．" class="open-in-new-tab bold-font">"【音声配信】&#129302; AIから発狂メール届く！？急にイケボを出せば何とかなると思っている俺 &#128526;【第35回】" Part.b Talk Audio</a>（Date of website launch: Oct 20, 2026.）</p>
 
-        <p class="note-title" id="note_a">C パート: &#128048;&#128035; 笑っていいけど，最後はしくしくピヨ；； &#129392; &#128147;<span style="font-weight: normal;font-size:75%">［長さ: 約12分］</span></p>
+        <p class="note-title" id="note_a">C パート: -<span style="font-weight: normal;font-size:75%">［長さ: 約-分］</span></p>
         <p style="text-align: center; text-indent: 0px; font-size: 1.5em;" class="bold-font">&#128064; 教授を探せ！&#128269;</p>
-
-        <p class="il_img_sp">
-          <span id="part-cSlider" class="weblog-fade-img weblogSlider">
-          <img
-            src="../media/others/weblog/radio/radio_35_2026-10-15_part-c1.webp"
-            class="weblog-fade-img__pic is-active" alt="part-c1">
-          <img
-            src="../media/others/weblog/radio/radio_35_2026-10-15_part-c2.webp"
-            class="weblog-fade-img__pic" alt="part-c2">
-          <img
-            src="../media/others/weblog/radio/radio_35_2026-10-15_part-c3.webp"
-            class="weblog-fade-img__pic" alt="part-c3">
-          <img
-            src="../media/others/weblog/radio/radio_35_2026-10-15_part-c4.webp"
-            class="weblog-fade-img__pic" alt="part-c4">
-          </span>
-        </p>
-        <p style="text-align: center; text-indent: 0px; margin-top: 2em;" class="bold-font">↓ヒント画像	&#127827;</p>
-        <p class="il_img_sp"><img src="../media/others/weblog/radio/radio_35_2026-10-15_part-c0.webp" class="inline_img"></p>
-        <p style="text-indent:0;">&#9654; Part.c (3/3): <a href="https://drive.google.com/file/d/1Fl4I4OA3N7UMlC9IUqrVY_h-8xlrcp-j/preview" target="_blank" title="Google LLC さま. 別ドメインのサーバ上に公開されたファイルへジャンプします．" class="open-in-new-tab bold-font">"【音声配信】&#129302; AIから発狂メール届く！？急にイケボを出せば何とかなると思っている俺 &#128526;【第35回】" Part.c Talk Audio</a>（Date of website launch: Oct 27, 2026.）</p>
-
+-->
         <hr>
 
-        <p class="weblog-info">※上記画像群はホモ・サピエンスの一個体が思考し，生成AI（OpenAI社・ChatGPT）に指示して出力させた素材を用いて独自に酸っぱエグく構成しました（シ○プルにツバがくしゃい）．</p>
-        <p class="weblog-info">音源: <span class="bold-font dotted-under-line">320kbps mp3</span>（高音質）; 参照先: Google Drive オンラインストレージ</p>
+        <p class="weblog-info">音源: <span class="bold-font dotted-under-line">256 - 320kbps mp3</span>（高音質）; 参照先: Google Drive オンラインストレージ</p>
     
         <details>
           <summary>ファイル及びデータについての詳細表示</summary>
-          <p style="text-indent:0;opacity:0.5">録音者情報: "Sys. T. Miyatake (Date of recording: Oct 15, 2026.)"</p>
+          <p style="text-indent:0;opacity:0.5">録音者情報: "Sys. T. Miyatake (Date of recording: Dec 15, 2026.)"</p>
           <p style="text-indent:0;"><span class="bold-font">ファイルに関する説明とお願い&colon;</span><br>Google LLC <a href="https://www.google.com/" target="_blank" title="Google LLC さま. この別ドメインのサイトへジャンプします．" class="open-in-new-tab">https://www.google.com/</a> のクラウドストレージサービス，Google Drive に保存されているファイルを参照しています．<br>サイトにお越しの皆さまに鑑賞いただくことを目的として，誰でも再生可能な状態に設定してあります．<br>当サイト利用者さまがオンラインサーバ上でファイルを再生してお楽しみいただく以外の，たとえばローカルへの保存などの行為はお控えくださいますよう，お願い申し上げます．</p>
           <p style="text-indent:0;"><span class="bold-font">ドライブにアップロードする理由&colon;</span><br>ファイルサイズが大きいため．</p>
         </details>
--->
+
 
 
 
@@ -178,7 +264,7 @@
         <p>貴重なご意見・ご感想・ご希望などをお聴かせくださると，ありがたいのです！ご協力いただける方は是非 <a href="../contact/index.html" title="お問い合わせページ" target="_blank" class="open-in-new-tab">筆者宛にご連絡</a> お願いいたします...！</p>
         <p>以上になります．今回もご清聴ありがとうございました！</p>
 
-        <p class="my-sign">[ Sys. T. Miyatake, (Dec 16, 2026. Last modified: none;) ]</p>
+        <p class="my-sign">[ Sys. T. Miyatake, (Dec 16, 2026. Last modified: Dec 21, 2026.;) ]</p>
     </article>
 
     <div class="back-top">
@@ -203,22 +289,27 @@
   </footer>
   <div class="page-bar" id="page-fin"></div>
   <script>
-  (() => {
-    const INTERVAL = 8000;
+    const form = document.getElementById('quiz');
+    const soundA = document.getElementById('soundA');
+    const soundB = document.getElementById('soundB');
 
-    document.querySelectorAll('.weblogSlider').forEach((slider) => {
-      const slides = slider.querySelectorAll('.weblog-fade-img__pic');
-      if (slides.length < 2) return;
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
 
-      let current = 0;
+      const names = ['q1', 'q2', 'q3', 'q4'];
+      const allAnswered = names.every(function (n) {
+        return form.querySelector('input[name="' + n + '"]:checked');
+      });
 
-      setInterval(() => {
-        slides[current].classList.remove('is-active');
-        current = (current + 1) % slides.length;
-        slides[current].classList.add('is-active');
-      }, INTERVAL);
+      soundA.pause(); soundA.currentTime = 0;
+      soundB.pause(); soundB.currentTime = 0;
+
+      if (allAnswered) {
+        soundA.play();
+      } else {
+        soundB.play();
+      }
     });
-  })();
   </script>
 </body>
 
